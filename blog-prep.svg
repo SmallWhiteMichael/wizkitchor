@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="WizKitchor illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e8da"/><stop offset="1" stop-color="#e2ebdf"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#2f4438" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1050" cy="140" r="190" fill="#ffffff" opacity="0.22"/>
+  <circle cx="120" cy="790" r="140" fill="#ffffff" opacity="0.18"/>
+  <ellipse cx="600" cy="780" rx="330" ry="26" fill="#2f4438" opacity="0.07"/>
+  <g filter="url(#shadow)">
+    <rect x="270" y="400" width="660" height="260" rx="34" fill="#e9d8c2" stroke="#2f4438" stroke-width="10"/>
+    <g transform="rotate(-12 600 500)">
+      <path d="M390 470 h330 q20 0 16 22 l-10 26 h-336 z" fill="#dfe8e2" stroke="#2f4438" stroke-width="9"/>
+      <rect x="300" y="470" width="92" height="48" rx="20" fill="#cf6a3a" stroke="#2f4438" stroke-width="9"/>
+    </g>
+    <circle cx="770" cy="620" r="52" fill="#cf6a3a" stroke="#2f4438" stroke-width="9"/>
+    <circle cx="880" cy="620" r="44" fill="#4c7a63" stroke="#2f4438" stroke-width="9"/>
+    <path d="M770 568 v-22" stroke="#4c7a63" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

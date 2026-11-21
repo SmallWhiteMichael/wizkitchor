@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 把下面所有 your-domain.com 替换成你的真实域名 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.com/index.html</loc><priority>1.0</priority></url>
+  <url><loc>https://your-domain.com/products.html</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=woven-straw-triangle-bag</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.com/blog.html</loc><priority>0.9</priority></url>
+  <url><loc>https://your-domain.com/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizchef-smart-cooker</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizbrew-temperature-kettle</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizcut-pro-knife-set</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizscale-smart-scale</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizfresh-vacuum-sealer</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/product.html?id=wizmix-mini-blender</loc><priority>0.7</priority></url>
+  <url><loc>https://your-domain.com/post.html?id=how-to-choose-a-smart-kitchen-scale</loc><priority>0.6</priority></url>
+  <url><loc>https://your-domain.com/post.html?id=five-ways-to-speed-up-meal-prep</loc><priority>0.6</priority></url>
+  <url><loc>https://your-domain.com/post.html?id=introducing-wizchef-smart-cooker</loc><priority>0.6</priority></url>
+  <url><loc>https://your-domain.com/post.html?id=care-and-cleaning-guide</loc><priority>0.6</priority></url>
+</urlset>
