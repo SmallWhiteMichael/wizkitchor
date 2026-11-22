@@ -24,13 +24,13 @@ const PRODUCTS = [
     tagline: "Handwoven texture, everyday ease.",
     description:
       "A lightweight paper-rope crochet bag with an oversized triangle silhouette and a contrast hollow-flower weave. Roomy enough for daily essentials, soft enough to sling over your shoulder, and distinctive enough to carry from beach days to city weekends.",
-    image: "assets/images/bags/bag-12.jpg",
+    image: "bag-12.jpg",
     gallery: [
-      "assets/images/bags/bag-12.jpg",
-      "assets/images/bags/bag-02.jpg",
-      "assets/images/bags/bag-06.jpg",
-      "assets/images/bags/bag-08.jpg",
-      "assets/images/bags/bag-04.jpg"
+      "bag-12.jpg",
+      "bag-02.jpg",
+      "bag-06.jpg",
+      "bag-08.jpg",
+      "bag-04.jpg"
     ],
     badge: "New Arrival",
     features: [
@@ -56,7 +56,7 @@ const PRODUCTS = [
     tagline: "One pot. Endless possibilities.",
     description:
       "A 5-litre smart cooker with 12 guided programmes that takes the guesswork out of everyday cooking. From slow braises to weeknight stir-fries, dinner follows your schedule, not the other way around.",
-    image: "assets/images/product-cooker.svg",
+    image: "product-cooker.svg",
     badge: "Bestseller",
     features: [
       "12 one-touch cooking programmes with automatic shut-off",
@@ -78,7 +78,7 @@ const PRODUCTS = [
     tagline: "The right temperature, every time.",
     description:
       "A gooseneck kettle built for people who care about the details. Set the exact temperature you need, and pour with the control of a professional barista.",
-    image: "assets/images/product-kettle.svg",
+    image: "product-kettle.svg",
     badge: "New",
     features: [
       "Adjustable temperature from 40 °C to 100 °C in 1 °C steps",
@@ -100,7 +100,7 @@ const PRODUCTS = [
     tagline: "Sharper cuts, calmer cooking.",
     description:
       "Three essential knives forged from high-carbon stainless steel, balanced for long prep sessions and designed to keep their edge far longer than ordinary kitchen knives.",
-    image: "assets/images/product-knives.svg",
+    image: "product-knives.svg",
     badge: "",
     features: [
       "High-carbon stainless steel blades with full tang",
@@ -122,7 +122,7 @@ const PRODUCTS = [
     tagline: "Precision you can see.",
     description:
       "A slim digital scale that reads to 0.1 gram and connects to the companion app for step-by-step recipes, portion tracking and nutritional estimates.",
-    image: "assets/images/product-scale.svg",
+    image: "product-scale.svg",
     badge: "Popular",
     features: [
       "0.1 g precision up to 3 kg capacity",
@@ -144,7 +144,7 @@ const PRODUCTS = [
     tagline: "Less waste, more flavour.",
     description:
       "Compact one-touch vacuum sealing that keeps ingredients fresh up to five times longer. Ideal for meal prep, bulk buying and freezer organisation.",
-    image: "assets/images/product-sealer.svg",
+    image: "product-sealer.svg",
     badge: "",
     features: [
       "One-touch vacuum and seal operation",
@@ -166,7 +166,7 @@ const PRODUCTS = [
     tagline: "Big blending, small footprint.",
     description:
       "A 600 W personal blender that goes from smoothie to sauce in under a minute. The travel lid means your breakfast is ready to go when you are.",
-    image: "assets/images/product-blender.svg",
+    image: "product-blender.svg",
     badge: "",
     features: [
       "600 W motor with six stainless steel blades",
@@ -190,7 +190,7 @@ const POSTS = [
     date: "2026-10-18",
     category: "Guides",
     readTime: "5 min read",
-    cover: "assets/images/blog-scale.svg",
+    cover: "blog-scale.svg",
     excerpt:
       "Grams, tare, app sync and precision: a plain-English guide to picking a scale that actually makes your cooking easier.",
     content: `
@@ -217,7 +217,7 @@ const POSTS = [
     date: "2026-09-30",
     category: "Tips",
     readTime: "4 min read",
-    cover: "assets/images/blog-prep.svg",
+    cover: "blog-prep.svg",
     excerpt:
       "Small changes to your routine can cut weeknight cooking time in half. These are the five that made the biggest difference in our test kitchen.",
     content: `
@@ -241,7 +241,7 @@ const POSTS = [
     date: "2026-09-12",
     category: "News",
     readTime: "3 min read",
-    cover: "assets/images/blog-cooker.svg",
+    cover: "blog-cooker.svg",
     excerpt:
       "Twelve guided programmes, a ceramic inner pot and a keep-warm mode that actually works. Meet the cooker we built for real weeknights.",
     content: `
@@ -260,7 +260,7 @@ const POSTS = [
     date: "2026-08-25",
     category: "Guides",
     readTime: "6 min read",
-    cover: "assets/images/blog-care.svg",
+    cover: "blog-care.svg",
     excerpt:
       "How to clean, store and maintain the tools you use most, without special products or a complicated routine.",
     content: `
