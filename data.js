@@ -18,35 +18,66 @@ const CONTACT = {
 
 const PRODUCTS = [
   {
-    id: "woven-straw-triangle-bag",
-    name: "Woven Straw Triangle Bag",
+    id: "round-handle-straw-tote",
+    name: "Round-Handle Straw Tote",
     category: "Bags",
-    tagline: "Handwoven texture, everyday ease.",
+    tagline: "A soft woven tote with a circular handle.",
     description:
-      "A lightweight paper-rope crochet bag with an oversized triangle silhouette and a contrast hollow-flower weave. Roomy enough for daily essentials, soft enough to sling over your shoulder, and distinctive enough to carry from beach days to city weekends.",
-    image: "bag-12.jpg",
+      "Handwoven from paper string in a warm brown finish, this relaxed hobo pairs a circular top handle with an adjustable shoulder strap. A cotton-lined interior, open patch pocket and front zipped pocket keep daily essentials neatly in reach, from beach days to city errands.",
+    image: "round-tote-01.jpg",
     gallery: [
-      "bag-12.jpg",
-      "bag-02.jpg",
-      "bag-06.jpg",
-      "bag-08.jpg",
-      "bag-04.jpg"
+      "round-tote-01.jpg",
+      "round-tote-02.jpg",
+      "round-tote-03.jpg",
+      "round-tote-04.jpg"
     ],
     badge: "New Arrival",
     features: [
-      "Hand-crocheted paper rope with a hollow square-flower pattern",
-      "Two-tone contrast weave in beige, black, camel or beige-brown",
-      "Soft, unstructured body with a single comfortable shoulder strap",
-      "Magnetic snap closure; weighs only 200 g",
-      "Spacious 35 x 35 x 35 cm shape for everyday essentials"
+      "Handwoven paper-string body in a warm brown finish",
+      "Circular top handle plus an adjustable shoulder strap",
+      "Cotton lining with an open patch pocket and front zipped pocket",
+      "Roomy L-size silhouette for a water bottle, book and daily essentials",
+      "Washable, tear-resistant kraft-paper construction"
     ],
     specs: [
-      ["Material", "Paper rope with polyester-cotton lining"],
-      ["Dimensions", "35 x 35 x 35 cm"],
+      ["Material", "Paper string with cotton lining"],
+      ["Dimensions", "38 x 28 x 10 cm"],
+      ["Closure", "Drawstring"],
+      ["Strap", "Adjustable shoulder strap"],
+      ["Pockets", "Open patch pocket + front zipped pocket"],
+      ["Colour", "Brown"]
+    ]
+  },
+  {
+    id: "straw-beach-top-handle-bag",
+    name: "Woven Straw Top-Handle Bag",
+    category: "Bags",
+    tagline: "A vintage handle with a summer-ready weave.",
+    description:
+      "Handwoven from paper straw and finished with a classic top handle, this roomy hobo is built for beach days, holidays and everyday errands. The polyester-lined interior holds your phone, wallet, cosmetics and more, while the 200 g body stays comfortable to carry.",
+    image: "bag-02.jpg",
+    gallery: [
+      "bag-02.jpg",
+      "bag-12.jpg",
+      "bag-04.jpg",
+      "bag-06.jpg",
+      "bag-08.jpg"
+    ],
+    badge: "New",
+    features: [
+      "Handwoven paper straw with a vintage top-handle silhouette",
+      "Roomy 37 x 35 x 37 cm interior with a jetted pocket",
+      "Lightweight 200 g build with a 40 cm shoulder strap",
+      "Polyester lining and button closure for everyday use",
+      "Made for vacations, beach days, shopping and daily wear"
+    ],
+    specs: [
+      ["Material", "Paper straw with polyester lining"],
+      ["Dimensions", "37 x 35 x 37 cm"],
       ["Weight", "200 g"],
-      ["Colours", "Beige / Black / Camel / Beige-Brown"],
-      ["Closure", "Magnetic snap"],
-      ["Strap", "Single shoulder strap"]
+      ["Strap length", "40 cm"],
+      ["Closure", "Button"],
+      ["Colour", "Brown"]
     ]
   },
   {
@@ -281,7 +312,40 @@ const POSTS = [
       </ul>
       <p>Ten minutes a month is enough to keep a small kitchen running smoothly.</p>
     `
-  }
+  },
+  {
+    id: "woven-straw-triangle-bag",
+    name: "Woven Straw Triangle Bag",
+    category: "Bags",
+    tagline: "Handwoven texture, everyday ease.",
+    description:
+      "A lightweight paper-rope crochet bag with an oversized triangle silhouette and a contrast hollow-flower weave. Roomy enough for daily essentials, soft enough to sling over your shoulder, and distinctive enough to carry from beach days to city weekends.",
+    image: "bag-12.jpg",
+    gallery: [
+      "bag-12.jpg",
+      "bag-02.jpg",
+      "bag-06.jpg",
+      "bag-08.jpg",
+      "bag-04.jpg"
+    ],
+    badge: "New Arrival",
+    features: [
+      "Hand-crocheted paper rope with a hollow square-flower pattern",
+      "Two-tone contrast weave in beige, black, camel or beige-brown",
+      "Soft, unstructured body with a single comfortable shoulder strap",
+      "Magnetic snap closure; weighs only 200 g",
+      "Spacious 35 x 35 x 35 cm shape for everyday essentials"
+    ],
+    specs: [
+      ["Material", "Paper rope with polyester-cotton lining"],
+      ["Dimensions", "35 x 35 x 35 cm"],
+      ["Weight", "200 g"],
+      ["Colours", "Beige / Black / Camel / Beige-Brown"],
+      ["Closure", "Magnetic snap"],
+      ["Strap", "Single shoulder strap"]
+    ]
+  },
+
 ];
 
 if (typeof window !== "undefined") {
